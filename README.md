@@ -1,6 +1,6 @@
-<img src="assets/header.svg" width="520" alt="Manuel Suhrcke. I sell AI projects and build the checks behind them.">
+<img src="assets/header.svg" width="520" alt="Manuel Suhrcke. I build AI tools and the checks behind them.">
 
-I study economics at Erasmus University Rotterdam and I'm Consulting Director for AI at 180 Degrees Consulting Rotterdam. There I scope paid AI projects around the client's problem, negotiate price and sign with the team, and run delivery.
+I study economics at Erasmus University Rotterdam and I'm Consulting Director for AI at 180 Degrees Consulting Rotterdam. There I focus on AI, and I built the system behind our client outreach.
 
 I'm looking for a full-time internship from late June to late August 2027, in go-to-market, product or business development.
 
