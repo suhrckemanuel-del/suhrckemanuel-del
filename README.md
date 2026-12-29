@@ -1,8 +1,6 @@
-<img src="assets/header.svg" width="520" alt="Manuel Suhrcke. I build AI tools and the checks behind them.">
+<img src="assets/header.svg" width="520" alt="Manuel Suhrcke. Consulting Director, AI, at 180 Degrees Consulting. Founder's Associate Intern in property tech. Economics at Erasmus University Rotterdam.">
 
-I study economics at Erasmus University Rotterdam and I'm Consulting Director for AI at 180 Degrees Consulting Rotterdam. There I focus on AI, and I built the system behind our client outreach.
-
-I'm looking for a full-time internship from late June to late August 2027, in go-to-market, product or business development.
+I study International Economics and Business Economics at Erasmus University Rotterdam and I'm Consulting Director for AI at 180 Degrees Consulting Rotterdam. I'm also a founder's associate intern at a property-tech startup that uses AI, where I work on go-to-market. Before that I wrote investment memos at Artea Global and did depositary controls at Aztec Group.
 
 ### Outreach that checks its claims
 
